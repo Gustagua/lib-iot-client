@@ -1,0 +1,13 @@
+name: gustagua_iot_client
+description: Cliente para dispositivos IoT
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  web_socket_channel: ^2.4.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
